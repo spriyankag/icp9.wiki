@@ -9,9 +9,10 @@
 
 ![](https://github.com/spriyankag/icp9/blob/master/Documentation/mongoConnection.PNG)
 
-
+command prompt screenshot
 ![](https://github.com/spriyankag/icp9/blob/master/Documentation/node.PNG)
 
+Search Data 
 ![](https://github.com/spriyankag/icp9/blob/master/Documentation/serachdata.PNG)
 
 
