@@ -1,4 +1,6 @@
-Created a database in mlab and inserted the data into database using MongoDbConnection.js file. 
+Created Mlab account and created a database in mlab. Provided connection to Mlab database by inserted data into database using MongoDbConnection.js file. Ran MongoConnection.js, Insertdata.js and searchdata.js files in command prompt.
+
+ 
 
 
 Inserted the document into database with fields first Name, last name, address, education, mail
