@@ -1,8 +1,10 @@
+
+Inserted the document into database with fields first Name, last name, address, education, mail
 ![](https://github.com/spriyankag/icp9/blob/master/Documentation/Code_Insertdata.PNG)
 
-![](https://github.com/spriyankag/icp9/blob/master/Documentation/code.PNG)
 
 Code Snippet
+
 ![](https://github.com/spriyankag/icp9/blob/master/Documentation/code%5B1%5D.PNG)
 
 Mlab Database
@@ -16,5 +18,4 @@ command prompt screenshot
 
 Search Data Code Snippet
 ![](https://github.com/spriyankag/icp9/blob/master/Documentation/serachdata.PNG)
-
 
